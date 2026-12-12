@@ -5,3 +5,4 @@ if __name__ == "__main__":
     result = add_three_numbers(50, 27, 2)
     print(f"The sum is: {result}")
 print("Hello World!")
+print("Hello World")
